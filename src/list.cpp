@@ -76,7 +76,7 @@ namespace lib {
 
   bool array_equal_bool(BaseGDL* p0, BaseGDL* p1,
       bool notypeconv = false, bool not_equal = false,
-      bool quiet = true);
+      bool quiet = true, bool different_lengths = false);
 
   void help_item(std::ostream& os,
       BaseGDL* par, DString parString, bool doIndentation);
